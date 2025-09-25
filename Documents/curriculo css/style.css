@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 20px;
+}
+
+nav a {
+  color: white;
+  margin-right: 15px;
+  text-decoration: none;
+}
+
+.flex-container {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.perfil, .experiencia, .idade, .formacao, form {
+  flex: 1;
+  background-color: #f2f2f2;
+  padding: 15px;
+  border-radius: 8px;
+}
